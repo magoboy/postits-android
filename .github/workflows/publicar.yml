@@ -1,0 +1,76 @@
+name: Publicar versão
+
+# Cada mudança que entra na main vira uma versão nova, assinada. O app instalado no
+# celular procura o versao.json da última versão publicada e se atualiza sozinho.
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['**.md', '.github/workflows/apk-teste.yml', '.github/scripts/**']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# Uma de cada vez e em ordem: a última publicada tem de ser a mais nova.
+concurrency:
+  group: publicar
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '17'
+          cache: gradle
+
+      - name: Instalar SDK do projeto
+        run: |
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-36" "build-tools;35.0.0"
+
+      - name: Testar
+        run: ./gradlew testDebugUnitTest lintDebug
+
+      - name: Gerar APK assinado
+        env:
+          CHAVE: ${{ secrets.ASSINATURA_JKS_BASE64 }}
+          PROPRIEDADES: ${{ secrets.ASSINATURA_PROPERTIES }}
+        run: |
+          test -n "$CHAVE" && test -n "$PROPRIEDADES"
+          trap 'rm -rf assinatura keystore.properties' EXIT
+          mkdir -p assinatura
+          printf '%s' "$CHAVE" | base64 -d > assinatura/postits.jks
+          printf '%s\n' "$PROPRIEDADES" > keystore.properties
+          ./gradlew assembleRelease -PnumeroBuild="$GITHUB_RUN_NUMBER"
+          cp app/build/outputs/apk/release/app-release.apk Postits.apk
+
+      # Com outra assinatura o Android recusaria a atualização no celular: melhor falhar aqui.
+      - name: Conferir assinatura
+        run: |
+          "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --print-certs Postits.apk > certificado.txt
+          grep -qi "SHA-256 digest: 8717b11a95d0453deafaf02a659bd15b3b9b05b9726da1cbeae454cf0f47b129" certificado.txt
+
+      - name: Publicar
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TITULO: ${{ github.event.head_commit.message }}
+        run: |
+          info=$("$ANDROID_HOME/build-tools/35.0.0/aapt2" dump badging Postits.apk | head -1)
+          codigo=$(sed -E "s/.*versionCode='([0-9]+)'.*/\1/" <<< "$info")
+          nome=$(sed -E "s/.*versionName='([^']+)'.*/\1/" <<< "$info")
+          tag="v$nome"
+          jq -n --argjson codigo "$codigo" --arg nome "$nome" \
+            --arg apk "https://github.com/$GITHUB_REPOSITORY/releases/download/$tag/Postits.apk" \
+            --arg sha256 "$(sha256sum Postits.apk | cut -d' ' -f1)" \
+            '{codigo: $codigo, nome: $nome, apk: $apk, sha256: $sha256}' | tee versao.json
+          printf '%s\n' "${TITULO:-Publicação manual}" > notas.txt
+          gh release create "$tag" Postits.apk versao.json --target "$GITHUB_SHA" --latest \
+            --title "Post-its $nome" --notes-file notas.txt

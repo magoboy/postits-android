@@ -1,0 +1,9 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <!-- seta com traço de caneta -->
+    <path android:pathData="M3.5,12.6 C8,11.6 13,11.9 19.2,12.1"
+        android:strokeColor="#D9480F" android:strokeWidth="2.7" android:strokeLineCap="round" android:fillColor="#00000000" />
+    <path android:pathData="M13.6,6.4 L19.6,12.1 L13.4,17.6"
+        android:strokeColor="#D9480F" android:strokeWidth="2.7" android:strokeLineCap="round"
+        android:strokeLineJoin="round" android:fillColor="#00000000" />
+</vector>

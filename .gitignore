@@ -1,0 +1,14 @@
+# compilação
+.gradle/
+.kotlin/
+build/
+*.apk
+*.aab
+.idea/
+local.properties
+
+# assinatura: nunca vai para o repositório (guarde cópia à parte)
+keystore.properties
+assinatura/
+*.jks
+*.keystore

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/raiz"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/desenho"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:contentDescription="@string/widget_resumo_nome"
+        android:scaleType="fitXY"
+        android:src="@drawable/previa_resumo" />
+
+    <!-- áreas de toque transparentes, postas pelo WidgetResumoProvider -->
+    <FrameLayout
+        android:id="@+id/zonas"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+</FrameLayout>

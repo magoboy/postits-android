@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="mesa">#F2ECDD</color>
+    <color name="tinta">#2B2414</color>
+    <color name="tinta_sec">#6B5D2E</color>
+    <color name="laranja">#D9480F</color>
+    <color name="papel">#FFE873</color>
+    <color name="papel_fim">#FFDF4D</color>
+    <color name="icone_fundo">#E8673A</color>
+</resources>

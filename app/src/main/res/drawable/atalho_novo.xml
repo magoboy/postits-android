@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ícone do atalho "Novo post-it": folha amarela com um + -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp" android:height="48dp" android:viewportWidth="48" android:viewportHeight="48">
+    <path android:fillColor="#FFF6E7B5" android:pathData="M0,0h48v48h-48z" />
+    <path android:fillColor="#FFFFE873" android:pathData="M12,13h24v18l-6,6h-18z" />
+    <path android:fillColor="#FFF2CF3A" android:pathData="M30,37v-6h6z" />
+    <path android:fillColor="#FF2B2414" android:pathData="M22.6,18.5h2.8v5.1h5.1v2.8h-5.1v5.1h-2.8v-5.1h-5.1v-2.8h5.1z" />
+</vector>

@@ -1,0 +1,28 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="220dp" android:height="150dp" android:viewportWidth="220" android:viewportHeight="150">
+    <path android:fillColor="#26000000" android:pathData="M9,14 L214,14 L214,120 Q213,141 193,141 L9,141 Z" />
+    <path android:pathData="M7,11 L213,11 L213,117 Q210.4,136.4 191,139 L7,139 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="7" android:startY="11" android:endX="213" android:endY="139"
+                android:startColor="#FFE873" android:endColor="#FFDF4D" />
+        </aapt:attr>
+    </path>
+    <path android:fillColor="#99FFFDF4" android:pathData="M70.0,5 L148.0,3 L149.0,20 L71.0,22 Z" />
+    <path android:strokeColor="#2B2414" android:strokeWidth="5.5" android:strokeLineCap="round" android:strokeLineJoin="round" android:fillColor="#00000000" android:pathData="M24,40 L100,40" />
+    <path android:strokeColor="#6B5D2E" android:strokeWidth="3" android:strokeLineCap="round" android:strokeLineJoin="round" android:fillColor="#00000000" android:pathData="M176,40 L196,40" />
+    <path android:strokeColor="#6B5D2E" android:strokeWidth="3" android:strokeLineCap="round" android:strokeLineJoin="round" android:fillColor="#00000000" android:pathData="M24,52 L142,52" />
+    <path android:strokeColor="#2B2414" android:strokeWidth="1.6" android:strokeLineCap="round" android:strokeLineJoin="round" android:fillColor="#00000000" android:pathData="M39.6,68 L110.0,68" />
+    <path android:strokeColor="#9A8A55" android:strokeWidth="1.2" android:strokeLineCap="round" android:strokeLineJoin="round" android:fillColor="#00000000" android:pathData="M110.0,68 L113.0,68 M115.5,68 L118.5,68 M121.0,68 L124.0,68 M126.5,68 L129.5,68 M132.0,68 L135.0,68 M137.5,68 L140.5,68 M143.0,68 L146.0,68 M148.5,68 L151.5,68 M154.0,68 L157.0,68 M159.5,68 L162.5,68 M165.0,68 L168.0,68 M170.5,68 L173.5,68 M176.0,68 L179.0,68" />
+    <path android:strokeColor="#6B5D2E" android:strokeWidth="2.2" android:strokeLineCap="round" android:strokeLineJoin="round" android:fillColor="#00000000" android:pathData="M31.6,78 L47.6,78" />
+    <path android:strokeColor="#6B5D2E" android:strokeWidth="2.2" android:strokeLineCap="round" android:strokeLineJoin="round" android:fillColor="#00000000" android:pathData="M66.8,78 L82.8,78" />
+    <path android:strokeColor="#D9480F" android:strokeWidth="2.2" android:strokeLineCap="round" android:strokeLineJoin="round" android:fillColor="#00000000" android:pathData="M102.0,78 L118.0,78" />
+    <path android:strokeColor="#6B5D2E" android:strokeWidth="2.2" android:strokeLineCap="round" android:strokeLineJoin="round" android:fillColor="#00000000" android:pathData="M137.2,78 L153.2,78" />
+    <path android:strokeColor="#6B5D2E" android:strokeWidth="2.2" android:strokeLineCap="round" android:strokeLineJoin="round" android:fillColor="#00000000" android:pathData="M172.4,78 L188.4,78" />
+    <path android:strokeColor="#D9480F" android:strokeWidth="2.4" android:strokeLineCap="round" android:strokeLineJoin="round" android:fillColor="#00000000" android:pathData="M24,92 L32,92 M28.5,88.5 L32,92 L28.5,95.5" />
+    <path android:strokeColor="#2B2414" android:strokeWidth="3.6" android:strokeLineCap="round" android:strokeLineJoin="round" android:fillColor="#00000000" android:pathData="M38,92 L172,92" />
+    <path android:fillColor="#2B2414" android:pathData="M37.0,68 a2.6,2.6 0 1,0 5.2,0 a2.6,2.6 0 1,0 -5.2,0 Z" />
+    <path android:fillColor="#2B2414" android:pathData="M72.2,68 a2.6,2.6 0 1,0 5.2,0 a2.6,2.6 0 1,0 -5.2,0 Z" />
+    <path android:fillColor="#D9480F" android:pathData="M105.8,68 a4.2,4.2 0 1,0 8.4,0 a4.2,4.2 0 1,0 -8.4,0 Z" />
+    <path android:fillColor="#FFE873" android:strokeColor="#6B5D2E" android:strokeWidth="1.2" android:pathData="M142.89999999999998,68 a2.3,2.3 0 1,0 4.6,0 a2.3,2.3 0 1,0 -4.6,0 Z" />
+    <path android:fillColor="#FFE873" android:strokeColor="#6B5D2E" android:strokeWidth="1.2" android:pathData="M178.1,68 a2.3,2.3 0 1,0 4.6,0 a2.3,2.3 0 1,0 -4.6,0 Z" />
+</vector>

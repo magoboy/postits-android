@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Post-its (teste)</string>
+    <string name="widget_lista_nome">Lista de processos (teste)</string>
+    <string name="widget_postit_nome">Um post-it (teste)</string>
+</resources>

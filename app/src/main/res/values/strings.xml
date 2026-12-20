@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Post-its</string>
+    <string name="widget_lista_nome">Lista de processos</string>
+    <string name="widget_lista_desc">Todos os post-its num só papel, com etapas e trâmite atual</string>
+    <string name="widget_postit_nome">Um post-it</string>
+    <string name="widget_postit_desc">Um processo só, no papel da cor dele</string>
+    <string name="widget_resumo_nome">Resumo dos post-its</string>
+    <string name="widget_resumo_desc">Seus processos resumidos: mural, etapas, parados ou placar</string>
+    <string name="titulo_lista">Processos</string>
+    <string name="vazio">Nenhum post-it. Toque aqui para criar.</string>
+    <string name="novo">Novo post-it</string>
+</resources>
